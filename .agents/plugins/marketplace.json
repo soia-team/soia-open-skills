@@ -10,7 +10,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/soia-team/soia-open-dev-skills.git",
-        "ref": "f8f68cb97dbdcf18692bc115df069b585ef056eb"
+        "ref": "b194f23a58c9aee2bc83b6c26db4faa168ba2ac2"
       },
       "interface": {
         "displayName": "工程与 UI 技能库",
