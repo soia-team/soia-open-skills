@@ -1,12 +1,12 @@
 # 技能详情页
 
-全生态 47 个公开技能，每个一页：触发词、产物、用法示例与安装命令。
+全生态 49 个公开技能，每个一页：触发词、产物、用法示例与安装命令。
 
 内容从各技能的 `SKILL.md` 派生，改技能后由 CI 校验是否同步。
 
 [← 返回门户](../../README.md)
 
-## `soia-pkm-vault`　27 个技能
+## `soia-pkm-vault`　29 个技能
 
 | 技能 | 一句话职责 |
 |---|---|
@@ -22,6 +22,7 @@
 | [`soia-pkm-clip-web`](soia-pkm-clip-web.md) | 归档网页、博客文章或公开播客节目到 Obsidian vault；可同时保留 shownotes 与本地音频 |
 | [`soia-pkm-clip-wechat-account`](soia-pkm-clip-wechat-account.md) | 批量归档用户自己管理的微信公众号已发文章到 Obsidian vault。支持官方 API、公众号后台接口、登录态 Cookie 三条路线，并按 url 去重 |
 | [`soia-pkm-clip-wechat-article`](soia-pkm-clip-wechat-article.md) | 归档单篇微信公众号文章到 Obsidian vault：抓取静态 HTML，提取标题、作者、正文、发布时间和配图，按 clip 家族规范落地；需要 PDF 时优先用 Obsidian 导出 |
+| [`soia-pkm-clip-wechat-channels`](soia-pkm-clip-wechat-channels.md) | 托管微信视频号抓取服务（wx_video_download + en0_direct_proxy + omlx 体检）、同步博主专辑与下载归位，联动转写与线上图文精修 |
 | [`soia-pkm-clip-x`](soia-pkm-clip-x.md) | 将单条 X/Twitter 推文、thread 或 Article 归档到 Obsidian vault |
 | [`soia-pkm-clip-x-profile`](soia-pkm-clip-x-profile.md) | 面向公开 X 账号的有限范围检索与研究：采集帖子窗口，按时间、关键词、主题、媒体、模型线索和内容条件筛选，输出账号概览、时间段总结、主题分析与可审计结果，并支持将明确选定的结果交给下游技能继续处理 |
 | [`soia-pkm-distill-article-opinion`](soia-pkm-distill-article-opinion.md) | 通过苏格拉底式逐问，把用户对 vault 文章的回答整理成其本人观点，并写入「我的看法」或主题综述 |
@@ -34,6 +35,7 @@
 | [`soia-pkm-manage-vault-lifecycle`](soia-pkm-manage-vault-lifecycle.md) | 规划并安全执行整个 Markdown/Obsidian 知识库，或知识库中指定模块的盘点、整理、改名、迁移、归档与清理 |
 | [`soia-pkm-organize-article-moc`](soia-pkm-organize-article-moc.md) | 将 Obsidian 文章库按元数据、主题双链、月份和两级 MOC 规范化整理 |
 | [`soia-pkm-query-vault`](soia-pkm-query-vault.md) | 以只读方式搜索整个 Markdown/Obsidian 知识库或指定模块，检索文件名、正文、frontmatter、标签、反向链接、代码与附件，并按来源层级返回可核验结果 |
+| [`soia-pkm-transcribe-media`](soia-pkm-transcribe-media.md) | 本地音视频转写、线上模型终审精修（图文并茂深度整理）并归档至 Obsidian 视频库与 NAS |
 | [`soia-pkm-transform-article-notebooklm`](soia-pkm-transform-article-notebooklm.md) | 用 NotebookLM 将文章转换为学习材料 |
 | [`soia-pkm-transform-article-visual`](soia-pkm-transform-article-visual.md) | 把文章转换为长图、信息图、海报、封面、插画等视觉产物。HTML/CSS 截图为本地默认方案，可选 Open Design 或 Codex 图生成 |
 | [`soia-pkm-translate-article-zh`](soia-pkm-translate-article-zh.md) | 将外文文章按 quick、normal 或 refined 模式翻译成独立中文稿，保持术语一致且不覆盖原文 |
