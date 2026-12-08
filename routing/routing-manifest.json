@@ -186,6 +186,12 @@
     "visibility": "public"
   },
   {
+    "skill_name": "soia-pkm-clip-wechat-channels",
+    "repo": "soia-open-pkm-vault-skills",
+    "skillPath": "skills/soia-pkm-clip-wechat-channels",
+    "visibility": "public"
+  },
+  {
     "skill_name": "soia-pkm-clip-x",
     "repo": "soia-open-pkm-vault-skills",
     "skillPath": "skills/soia-pkm-clip-x",
@@ -255,6 +261,12 @@
     "skill_name": "soia-pkm-query-vault",
     "repo": "soia-open-pkm-vault-skills",
     "skillPath": "skills/soia-pkm-query-vault",
+    "visibility": "public"
+  },
+  {
+    "skill_name": "soia-pkm-transcribe-media",
+    "repo": "soia-open-pkm-vault-skills",
+    "skillPath": "skills/soia-pkm-transcribe-media",
     "visibility": "public"
   },
   {
