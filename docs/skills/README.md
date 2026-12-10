@@ -22,7 +22,7 @@
 | [`soia-pkm-clip-web`](soia-pkm-clip-web.md) | 归档网页、博客文章或公开播客节目到 Obsidian vault；可同时保留 shownotes 与本地音频 |
 | [`soia-pkm-clip-wechat-account`](soia-pkm-clip-wechat-account.md) | 批量归档用户自己管理的微信公众号已发文章到 Obsidian vault。支持官方 API、公众号后台接口、登录态 Cookie 三条路线，并按 url 去重 |
 | [`soia-pkm-clip-wechat-article`](soia-pkm-clip-wechat-article.md) | 归档单篇微信公众号文章到 Obsidian vault：抓取静态 HTML，提取标题、作者、正文、发布时间和配图，按 clip 家族规范落地；需要 PDF 时优先用 Obsidian 导出 |
-| [`soia-pkm-clip-wechat-channels`](soia-pkm-clip-wechat-channels.md) | 托管微信视频号抓取服务（wx_video_download + en0_direct_proxy + omlx 体检）、同步博主专辑与下载归位，联动转写与线上图文精修 |
+| [`soia-pkm-clip-wechat-channels`](soia-pkm-clip-wechat-channels.md) | 托管微信视频号抓取服务（wx_video_download + en0_direct_proxy + omlx 体检）、单条链接（liteapp / sph）直接归档、同步博主专辑与下载归位，联动转写与线上图文精修 |
 | [`soia-pkm-clip-x`](soia-pkm-clip-x.md) | 将单条 X/Twitter 推文、thread 或 Article 归档到 Obsidian vault |
 | [`soia-pkm-clip-x-profile`](soia-pkm-clip-x-profile.md) | 面向公开 X 账号的有限范围检索与研究：采集帖子窗口，按时间、关键词、主题、媒体、模型线索和内容条件筛选，输出账号概览、时间段总结、主题分析与可审计结果，并支持将明确选定的结果交给下游技能继续处理 |
 | [`soia-pkm-distill-article-opinion`](soia-pkm-distill-article-opinion.md) | 通过苏格拉底式逐问，把用户对 vault 文章的回答整理成其本人观点，并写入「我的看法」或主题综述 |

@@ -218,7 +218,7 @@
   },
   {
     "name": "soia-pkm-clip-wechat-channels",
-    "description": "托管微信视频号抓取服务（wx_video_download + en0_direct_proxy + omlx 体检）、同步博主专辑与下载归位，联动转写与线上图文精修。触发：「归档视频号博主」「同步视频号直播回放」「启动视频号下载服务」「整理刚下载的视频号视频」",
+    "description": "托管微信视频号抓取服务（wx_video_download + en0_direct_proxy + omlx 体检）、单条链接（liteapp / sph）直接归档、同步博主专辑与下载归位，联动转写与线上图文精修。触发：「归档 <视频号链接>」「归档视频 <链接>」「归档视频号博主」「同步视频号直播回放」「启动视频号下载服务」「整理刚下载的视频号视频」",
     "source": {
       "repository": "soia-open-pkm-vault-skills"
     }
