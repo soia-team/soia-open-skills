@@ -1,6 +1,6 @@
 # soia-pkm-clip-wechat-channels
 
-> 托管微信视频号抓取服务（wx_video_download + en0_direct_proxy + omlx 体检）、同步博主专辑与下载归位，联动转写与线上图文精修
+> 托管微信视频号抓取服务（wx_video_download + en0_direct_proxy + omlx 体检）、单条链接（liteapp / sph）直接归档、同步博主专辑与下载归位，联动转写与线上图文精修
 
 所属：[`soia-pkm-vault`](https://github.com/soia-team/soia-open-pkm-vault-skills) · [技能源码](https://github.com/soia-team/soia-open-pkm-vault-skills/tree/main/skills/soia-pkm-clip-wechat-channels) · [← 全部技能](README.md)
 
@@ -8,7 +8,7 @@
 
 装好后用自然语言说话即可，Agent 按下列意图命中本技能：
 
-「归档视频号博主」「同步视频号直播回放」「启动视频号下载服务」「整理刚下载的视频号视频」
+「归档 <视频号链接>」「归档视频 <链接>」「归档视频号博主」「同步视频号直播回放」「启动视频号下载服务」「整理刚下载的视频号视频」
 
 ## 能力与用法
 
@@ -24,6 +24,7 @@
 
 ### 客户如何使用
 
+- 「归档 `https://liteapp.weixin.qq.com/...`」或「归档视频 `https://weixin.qq.com/sph/...`」（单条直达：`clip-url --wait` → `ingest-downloads` → `transcribe` → 四件套）
 - 「帮我体检微信视频号和本地转写服务的状态（`doctor`）」
 - 「启动视频号本地下载与物理网卡直连服务，全量同步博主 `<博主名>` 的直播回放目录」
 - 「按时间和分类重新整理 `<博主名>` 的 `00_专辑总览.md` 和 `.base` 视图（`rebuild-overview`）」
