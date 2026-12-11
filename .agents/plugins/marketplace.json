@@ -54,7 +54,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/soia-team/soia-open-pkm-vault-skills.git",
-        "ref": "72865ff3cd6af2b04960e4f54d978474dc91c3a6"
+        "ref": "f7216c11fb112e899b215ad8c73b9bc5969ad8bd"
       },
       "interface": {
         "displayName": "知识库技能库",
